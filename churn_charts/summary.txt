@@ -1,0 +1,10 @@
+
+KEY FINDINGS
+------------
+- Overall churn rate: 26.58%
+- Month-to-month customers churn far more than one/two-year contract customers
+  (see 05_churn_rate_by_contract.png for exact rates).
+- 31.84% of ALL churned customers are new (tenure <= 3 months)
+  on month-to-month contracts — the single highest-risk segment.
+- Churn risk drops sharply as tenure increases (see 06_churn_rate_by_tenure_band.png).
+- Customers with higher MonthlyCharges show higher churn (see 03 & 04).
